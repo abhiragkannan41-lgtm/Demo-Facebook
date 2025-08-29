@@ -1,0 +1,263 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color:rgb(24, 119, 242) ;
+    height: 60px;
+    position: relative;
+    width: 100vw;
+}
+
+.logo {
+    position: absolute;
+    top: 15px;
+    left: 30px;
+    color: white;
+}
+
+.loginform {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+}
+
+#rem{
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    margin-left: 12px;
+    text-decoration: none;
+    color:rgb(195, 198, 198) ;
+    
+}
+
+#check{
+    position: absolute;
+    bottom: 20px;
+    margin-left: 12px;
+}
+
+.loginform a {
+    position: absolute;
+    bottom: 20px;
+    color:rgb(195, 198, 198) ;
+    text-decoration: none;
+    display:inline-block;
+
+}
+
+.logininp {
+    border: 2px solid;
+}
+
+.loginsubmit {
+    background-color: #4268b3;
+    color: #ffffff;
+    
+}
+
+.content{
+    background: linear-gradient(#ffffff, #a0b0ca);
+    width:100vw;
+    position: relative;
+    height:800px;
+    
+    
+}
+
+.left-content{
+    position: absolute;
+    width:50%;
+    float:left;
+    padding-left: 85px;
+    padding-top: 60px;
+}
+
+.content .help{
+    
+    /* font-family: "Edu NSW ACT Cursive"; */
+    /* font-optical-sizing: auto; */
+    /* font-weight: 100px; */
+    font-style:italic;
+    font-weight:bold;
+    font-size: 25px;
+    color: #022265;
+}
+
+.content .connect{
+    margin-top: 10px;
+    width: 50%;
+	height: 50px;
+     /* margin: 30px 0 0 30px; */
+      
+    
+}
+
+.right-content{
+    position: absolute;
+    width:40%;
+    float:right; 
+    top: 65px;
+    right: 40px;
+}
+
+.content .sign h2{
+    font-style: arial;
+    font-size: 35px;
+    color: #022265;
+    /* margin: 30px 0 0 30px; */
+    /* float: right;
+    padding-right: 250px;
+    padding-bottom: 250px; */
+}
+
+
+.sign h3{
+    font-style: oblique;
+    font-size: 25px;
+    color: #193165;
+    /* margin: 30px 0 0 30px; */
+    /* float:right;
+    padding-right: 250px;
+    padding-bottom: 250px; */
+}
+
+.form{
+    position: absolute;
+    width:50%;
+    float:right; 
+    top: 65px;
+    right: 40px;
+}
+
+
+.signupfields{
+    color: rgb(34, 34, 141);
+    position: absolute;
+    top: 25px ;
+    right: 300px;
+    font-size: 12px; 
+}
+
+.frname{
+    position: absolute;
+    padding-bottom: 130px;
+    left: -65px; 
+    padding-top: 8px;
+}
+
+.fn{
+    padding: 0px;
+    margin: 6px;
+    box-sizing: border-box;
+   
+}
+
+.lsname{
+   position: absolute;
+    padding-bottom: 130px;
+     left: -65px;
+     padding-top: 8px;  
+}
+
+.ls{
+    padding: 0px;
+    margin: 6px;
+    box-sizing: border-box; 
+}
+
+.email{
+    position: absolute;
+     padding-bottom: 130px;
+     left: -68px;
+     padding-top: 8px;
+}
+
+.em{
+     padding: 0px;
+    margin: 6px;
+    box-sizing: border-box;
+}
+
+.pass{
+    position: absolute;
+    padding-bottom: 130px;
+     left: -84px;
+     padding-top: 8px;
+}
+
+.ps{
+     padding: 0px;
+    margin: 6px;
+    box-sizing: border-box;
+}
+
+.me{
+     position: absolute;
+    padding-bottom: 130px;
+    padding-top: 8px;
+     left: -33px;
+}
+
+.sx{
+     padding: 0px;
+    margin: 8px;
+    box-sizing: border-box;
+}
+
+.bir{
+     position: absolute;
+    padding-bottom: 130px;
+     left: -55px;
+     padding-top: 4px;
+}
+
+.mn{
+    padding-left: 8px;
+}
+
+.providelink{
+    position: absolute;
+    top: 280px;
+    left: 100px;
+    font-size: small;
+}
+
+.providelink a{
+    text-decoration: none;
+}
+
+.signupbutton{
+    position: absolute;
+    top: 300px;
+    left:100px ;
+}
+
+.buttoncolour{
+    background-color: green;
+    color: white;
+}
+
+.partitionline{
+    position: absolute;
+    top: 350px ;
+    right: 99px ;
+    color: midnightblue;
+}
+
+.CreatePageLink{
+    position: absolute;
+    top: 365px;
+    right: 275px;
+    
+}
+
+.img_importing{
+    position: absolute;
+    top:110px ;
+    left: 65px;
+    opacity: 0.5;
+}
